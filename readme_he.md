@@ -2,7 +2,7 @@
 
 תוסף Folia ב-Kotlin עבור שרתי 8b8t ו-Anarchy.
 
-נבנה עם JDK 25, Kotlin 2.4.10, וה-API של Folia 26.2.
+נבנה עם JDK 25, Kotlin 2.4.10, וה-API של Folia 26.3.
 
 ## תכונות
 

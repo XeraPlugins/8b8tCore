@@ -2,7 +2,7 @@
 
 Kotlin Folia plugin for 8b8t and anarchy servers.
 
-Built with JDK 25, Kotlin 2.4.10, and the Folia 26.2 API.
+Built with JDK 25, Kotlin 2.4.10, and the Folia 26.3 API (Speleothem 26.3).
 
 ## Features
 
